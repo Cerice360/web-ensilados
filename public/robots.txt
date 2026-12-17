@@ -1,2 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /login.html
+Disallow: /register.html
+Disallow: /pedidos.html
+
+Sitemap: https://ensilados.cerice360.com/sitemap.xml
